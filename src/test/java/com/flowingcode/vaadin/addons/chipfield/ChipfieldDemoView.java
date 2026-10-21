@@ -27,7 +27,7 @@ import com.vaadin.flow.router.ParentLayout;
 import com.vaadin.flow.router.Route;
 
 @SuppressWarnings("serial")
-@StyleSheet("context://frontend/styles/demo-styles.css")
+@StyleSheet("context://styles/chipfield/demo-styles.css")
 @ParentLayout(DemoLayout.class)
 @Route("chipfield")
 @GithubLink("https://github.com/FlowingCode/ChipFieldAddon")
