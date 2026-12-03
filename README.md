@@ -145,7 +145,7 @@ binder.setBean(planet);
 
 By default, Vaadin Flow only includes `com/vaadin/flow/component` to be always scanned for UI components and views. For this reason, the add-on might need to be allowed in order to display correctly. 
 
-To do so, just add `com.flowingcode` to the `vaadin.allowed-packages` property (Vaadin 14-23: `vaadin.whitelisted-packages`) in `src/main/resources/application.properties`, like:
+To do so, just add `com.flowingcode` to the `vaadin.allowed-packages` property (Vaadin 14-24.3: `vaadin.whitelisted-packages`) in `src/main/resources/application.properties`, like:
 
 ```
 vaadin.allowed-packages = com.vaadin,org.vaadin,dev.hilla,com.flowingcode
