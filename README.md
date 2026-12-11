@@ -1,6 +1,6 @@
 [![Published on Vaadin Directory](https://img.shields.io/badge/Vaadin%20Directory-published-00b4f0.svg)](https://vaadin.com/directory/component/chipfield-addon)
 [![Stars on vaadin.com/directory](https://img.shields.io/vaadin-directory/star/chipfield-addon.svg)](https://vaadin.com/directory/component/chipfield-addon)
-[![Build Status](https://jenkins.flowingcode.com/buildStatus/icon?job=ChipField-14-addon)](https://jenkins.flowingcode.com/job/ChipField-14-addon/)
+[![Build Status](https://github.com/FlowingCode/ChipFieldAddon/actions/workflows/maven.yml/badge.svg)](https://github.com/FlowingCode/ChipFieldAddon/actions/workflows/maven.yml)
 [![Vaadin Directory](https://img.shields.io/vaadin-directory/v/chipfield-addon)](https://vaadin.com/directory/component/chipfield-addon)
 [![Javadoc](https://img.shields.io/badge/javadoc-00b4f0)](https://javadoc.flowingcode.com/artifact/com.flowingcode.vaadin.addons.chipfield/chipfield-addon)
 
@@ -52,7 +52,7 @@ Add the following dependencies in your pom.xml file:
 </repository>
 ```
 
-For SNAPSHOT versions see [here](https://maven.flowingcode.com/snapshots/).
+SNAPSHOT versions are published to [GitHub Packages](https://github.com/FlowingCode/ChipFieldAddon/packages) (`https://maven.pkg.github.com/FlowingCode/ChipFieldAddon`), which requires authenticating with a GitHub token that has the `read:packages` scope.
 
 ## Building and running demo
 
